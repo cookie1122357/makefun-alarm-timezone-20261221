@@ -1,13 +1,14 @@
-"""Funniest Excuse for Sleeping Through Your Alarm (v1 draft).
+"""Funniest Excuse for Sleeping Through Your Alarm.
 
-One short line, believable detail; gate 1-140 chars.
+Final (v2): Luna-polished time-zone angle, trimmed; 107 of 140
+chars, noon punchline last. Distinct from the snooze entry.
 """
 
 import os
 
 TEXT = (
-    "I slept through it because my alarm was buried under yesterday's "
-    "jeans, muffled to a very polite whisper."
+    "My phone updated overnight and reset my alarm to another "
+    "time zone—apparently mornings start at noon there."
 )
 
 LIMIT = 140
